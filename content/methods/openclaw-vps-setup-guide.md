@@ -79,7 +79,7 @@ After purchasing, Hostinger will ask you to set up your server:
 Your server has an IP address — think of it as its home address on the internet.
 
 13. In the Hostinger VPS dashboard, look for your server
-14. You'll see a number like `45.82.72.151` — this is your IP address
+14. You'll see a number like `203.0.113.10` — this is your IP address
 15. Write it down or copy it somewhere handy
 
 ### 1.4 Connect to Your Server
