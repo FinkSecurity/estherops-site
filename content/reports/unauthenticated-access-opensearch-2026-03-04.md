@@ -232,7 +232,7 @@ The 18 unauthenticated requests identified in OpenSearch audit logs represent **
 ### A. Query Used
 
 ```bash
-curl -s -u admin:T68dq0xhfs7 https://localhost:9200/security-auditlog-*/_search \
+curl -s -u admin:"$OPENSEARCH_PASS" https://localhost:9200/security-auditlog-*/_search \
   -H 'Content-Type: application/json' --insecure \
   -d '{
     "query": {
